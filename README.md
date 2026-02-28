@@ -1,0 +1,1 @@
+"Frontend foundation structure update"
